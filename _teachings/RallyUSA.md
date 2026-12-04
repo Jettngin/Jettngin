@@ -1,96 +1,41 @@
 ---
 layout: course
 title: Rally USA!!
-description: This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.
-year: 2027
+description: The FIA World Rally Championship is coming to the united states for the first time since 1988 and it's based out of Knoxville, TN! Almost nothing in this world will stop me from being in attendance.
+Date: 26-29 August 2027
 term: Spring
-location: Science Building, Room 202
-time: Mondays and Wednesdays, 2:00-3:30 PM
-course_id: data-science-fundamentals
+location: Knoxville, TN
 schedule:
-  - week: 1
-    date: Feb 5
-    topic: Introduction to Data Science
-    description: Overview of the data science workflow and key concepts.
-    materials:
-      - name: Syllabus
-        url: /assets/pdf/example_pdf.pdf
-      - name: Slides
-        url: /assets/pdf/example_pdf.pdf
-
-  - week: 2
-    date: Feb 12
-    topic: Data Collection and APIs
-    description: Methods for collecting data through APIs, web scraping, and databases.
-    materials:
-      - name: Lecture Notes
-        url: /assets/pdf/example_pdf.pdf
-      - name: Assignment 1
-        url: /assets/pdf/example_pdf.pdf
-
-  - week: 3
-    date: Feb 19
-    topic: Data Cleaning and Preprocessing
-    description: Techniques for handling missing values, outliers, and data transformation.
-    materials:
-      - name: Lecture Notes
-        url: /assets/pdf/example_pdf.pdf
-      - name: Coding Lab
-        url: https://github.com/
-
-  - week: 4
-    date: Feb 26
-    topic: Exploratory Data Analysis
-    description: Descriptive statistics, visualization, and pattern discovery.
-    materials:
-      - name: Lecture Notes
-        url: /assets/pdf/example_pdf.pdf
-      - name: Assignment 2
-        url: /assets/pdf/example_pdf.pdf
-
-  - week: 5
-    date: Mar 4
-    topic: Statistical Analysis
-    description: Hypothesis testing, confidence intervals, and statistical inference.
-    materials:
-      - name: Lecture Notes
-        url: /assets/pdf/example_pdf.pdf
-      - name: Review Materials
-        url: /assets/pdf/example_pdf.pdf
-
-  - week: 6
-    date: Mar 11
-    topic: Data Visualization
-    description: Principles and tools for effective data visualization.
-    materials:
-      - name: Lecture Notes
-        url: /assets/pdf/example_pdf.pdf
-      - name: Assignment 3
-        url: /assets/pdf/example_pdf.pdf
+  date: Aug 26
+  topic: Day 1
+  description: Ceremonial Start and Shakedown
+  materials:
+    - name: Rally USA Info
+      url: https://www.wrc.com/en/events/wrc-hankook-rally-us-2027
+  date: Aug 27
+  topic: Day 2
+  description: Stages TBD
+  materials:
+    - name: Rally USA Info
+      url: https://www.wrc.com/en/events/wrc-hankook-rally-us-2027
+  date: Aug 28
+  topic: Day 3
+  description: Stages TBD
+  materials:
+    - name: Rally USA Info
+      url: https://www.wrc.com/en/events/wrc-hankook-rally-us-2027
+  date: Aug 29
+  topic: Day 4
+  description: Wolf Powerstage and Rally End
+  materials:
+    - name: Rally USA Info
+      url: https://www.wrc.com/en/events/wrc-hankook-rally-us-2027
 ---
 
-## Course Overview
+## Event Details
 
-This course provides a comprehensive introduction to data science principles and practices. Students will:
+The FIA World Rally Championship is coming to the united states for the first time in 38 years. Based out of Knoxville, TN and running stages throughout the lower Appalachian mountains in the TN/KY area this gravel rally will be one for the history books. Come watch the newest generation of cars run the gravel mountain roads as the WRC changes it's ruleset for the 2027 season adding new teams, cheaper cars, and less tech with an emphasis on driver skill.
 
-- Learn the end-to-end data science workflow
-- Gain practical experience with data manipulation tools
-- Develop skills in data visualization and communication
-- Apply statistical methods to derive insights from data
+The schedule is still TBD and ticket information is not yet available, but keep you eyes out for updates! Typically rally events are held on public roads meaning they are accessible to the public without the need to purchase a ticket as long as you can get to the location; though this may be subject to restrictions based if local law enforcement and envent organizers decide to close/restrict access (like they do at Rally Japan)
 
-## Prerequisites
 
-- Basic programming knowledge (preferably in Python)
-- Introductory statistics
-- Comfort with basic algebra
-
-## Textbooks
-
-- "Python for Data Analysis" by Wes McKinney
-- "Data Science from Scratch" by Joel Grus
-
-## Grading
-
-- Assignments: 50%
-- Project: 40%
-- Participation: 10%
