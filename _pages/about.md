@@ -24,6 +24,6 @@ Howdy, welcome to my website!
 
 In an attempt to create more genuine connections and separate myself from the mental poison that seems to go hand in hand with social media I've decided to consolidate my online presence here! 
 
-Here you will find everything from my old Instagram posts (under the Instagram-archives tag), to my (new) blog, to my professional resume. See what projects I've been working on in the Projects tab or check out my Blog for Instagram style updates about my life. 
+Here you will find everything from my old Instagram posts to my professional resume. Keep up with my latest projects, such as my 1992 Mazda Miata, in the Projects tab or check out The (Para)Social Circle for Instagram style posts about my life.
 
-I'm excited to continue developing this space with updates about my latest shenanigans!
+I'm excited to continue developing this space with updates on my latest shenanigans!
