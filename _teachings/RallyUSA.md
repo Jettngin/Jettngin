@@ -3,7 +3,6 @@ layout: course
 title: Rally USA!!
 description: The FIA World Rally Championship is coming to the united states for the first time since 1988 and it's based out of Knoxville, TN! Almost nothing in this world will stop me from being in attendance.
 Date: 26-29 August 2027
-term: Spring
 location: Knoxville, TN
 schedule:
   date: Aug 26
