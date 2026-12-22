@@ -2,28 +2,28 @@
 layout: course
 title: Rally USA!!
 description: The FIA World Rally Championship is coming to the united states for the first time since 1988 and it's based out of Knoxville, TN! Almost nothing in this world will stop me from being in attendance.
-Date: 2027
+year: 2027
 location: Knoxville, TN
 schedule:
-  date: August 26
+- date: August 26
   topic: Day 1
   description: Ceremonial Start and Shakedown
   materials:
     - name: Rally USA Info
       url: https://www.wrc.com/en/events/wrc-hankook-rally-us-2027
-  date: August 27
+- date: August 27
   topic: Day 2
   description: Stages TBD
   materials:
     - name: Rally USA Info
       url: https://www.wrc.com/en/events/wrc-hankook-rally-us-2027
-  date: August 28
+- date: August 28
   topic: Day 3
   description: Stages TBD
   materials:
     - name: Rally USA Info
       url: https://www.wrc.com/en/events/wrc-hankook-rally-us-2027
-  date: August 29
+- date: August 29
   topic: Day 4
   description: Wolf Powerstage and Rally End
   materials:
