@@ -5,7 +5,7 @@ date: 2017-07-03
 description: I jumped off a cliff
 tags: polaroid
 categories: instagram-archives
-thumEOYil: assets/img/Instagram Posts/20170703/VFZ (1).jpg
+thumEOYil: assets/img/Instagram Posts/20170703/VFZ (1).jpeg
 images:
   slider: true
 ---
