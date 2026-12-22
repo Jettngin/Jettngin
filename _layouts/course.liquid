@@ -2,18 +2,14 @@
 layout: page
 ---
 <div class="course">
-  {% if page.instructor or page.term or page.location or page.time %}
+  {% if page.date or page.location or page.time %}
     <div class="course-info">
-      {% if page.instructor %}
-        <p><strong>Instructor:</strong> {{ page.instructor }}</p>
-      {% endif %}
-
-      {% if page.term %}
-        <p><strong>Term:</strong> {{ page.term }}</p>
-      {% endif %}
-
-      {% if page.location %}
+ {% if page.location %}
         <p><strong>Location:</strong> {{ page.location }}</p>
+      {% endif %}
+      
+      {% if page.date %}
+        <p><strong>Term:</strong> {{ page.date }}</p>
       {% endif %}
 
       {% if page.time %}
@@ -29,7 +25,6 @@ layout: page
     <table class="table table-sm table-responsive">
       <thead>
         <tr>
-          <th>Week</th>
           <th>Date</th>
           <th>Topic</th>
           <th>Materials</th>
@@ -38,7 +33,6 @@ layout: page
       <tbody>
         {% for entry in page.schedule %}
           <tr>
-            <td>{{ entry.week }}</td>
             <td>{{ entry.date }}</td>
             <td>
               {% if entry.topic %}
